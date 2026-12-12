@@ -1,6 +1,6 @@
 ---
 name: slop-monitor
-description: Keep long coding sessions from piling up slop (dead code, duplicated helpers, needless abstractions). Use during long multi-step coding tasks: after every ~150 added lines, stop and clean up what you wrote before continuing. Based on "Evaluating Code Slop in Long-Horizon Coding Agents" (arXiv:2612.01914).
+description: "Keep long coding sessions from piling up slop (dead code, duplicated helpers, needless abstractions). Use during long multi-step coding tasks: after every ~150 added lines, stop and clean up what you wrote before continuing. Based on \"Evaluating Code Slop in Long-Horizon Coding Agents\" (arXiv:2612.01914)."
 ---
 
 # slop-monitor
