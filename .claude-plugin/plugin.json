@@ -1,0 +1,21 @@
+{
+  "name": "slop-monitor",
+  "version": "0.1.0",
+  "description": "Keep long Claude Code sessions clean: when the diff grows by 150 lines, the agent is asked to remove dead code, duplicates and needless abstractions before it continues. Implements the monitor-triggered cleanup of arXiv:2612.01914, which cut slop most at 25% less cost than fixed schedules.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/slop-monitor",
+  "repository": "https://github.com/manuelpaulo/slop-monitor",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "code-quality",
+    "ai-slop",
+    "refactoring",
+    "coding-agents",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

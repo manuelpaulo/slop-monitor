@@ -1,0 +1,9 @@
+{
+  "description": "slop-monitor: ask for a cleanup when the session's diff grows past a threshold (arXiv:2612.01914)",
+  "hooks": {
+    "PostToolUse": [
+      { "matcher": "Edit|MultiEdit|Write|NotebookEdit",
+        "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/slop_monitor.py\"", "timeout": 15 } ] }
+    ]
+  }
+}

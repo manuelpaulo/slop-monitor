@@ -1,0 +1,14 @@
+{
+  "name": "slop-monitor",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Monitor-triggered cleanup for long coding sessions (arXiv:2612.01914).",
+  "plugins": [
+    {
+      "name": "slop-monitor",
+      "source": "./",
+      "description": "Ask for a cleanup when the diff grows."
+    }
+  ]
+}

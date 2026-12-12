@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "slop-monitor"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/slop-monitor"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Evaluating Code Slop in Long-Horizon Coding Agents"
+  authors:
+    - family-names: Gandhi
+      given-names: Shubham
+    - family-names: Agarwal
+      given-names: Shyam
+    - family-names: Kotalwar
+      given-names: Nachiket
+    - family-names: Naik
+      given-names: Atharva
+  journal: "arXiv preprint arXiv:2612.01914"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.01914"
