@@ -6,6 +6,31 @@
 
 **Long coding sessions pile up slop. Clean up when the diff grows, not once at the end.**
 
+## In plain words
+
+**The problem.** On long jobs, AI coding assistants leave mess behind: code
+that is never used, the same helper written twice, structures nobody needs.
+People call it "slop".
+
+**Why it matters.** The mess piles up and makes the code harder to read and
+change later. The paper found that one cleanup at the end barely helps, while
+cleaning up during the work, when the amount of new code grows, helps most.
+
+**What this repo does.** It watches how much code Claude Code has added in
+the session. Every 150 new lines or so, it asks the assistant to pause, tidy
+up what it just wrote without changing what it does, run the tests, and
+carry on.
+
+**What we saw.** Building a small app, Claude Haiku was asked to clean up
+three times, and each time it found and removed real mess (a duplicated
+helper, needless code). This shows it working; we did not measure how much
+mess it saves overall.
+
+**Who it is for.** People who give Claude Code long building tasks. It
+measures size, not quality, so it is a nudge, not a code review.
+
+## For developers
+
 Over long tasks, coding agents leave dead code, unused imports, duplicated
 helpers and abstractions nobody needs. *Evaluating Code Slop in Long-Horizon
 Coding Agents* (Gandhi, Agarwal, Kotalwar and Naik,
